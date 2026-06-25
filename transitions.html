@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DHTML Filters and Transitions Demo</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        background-color: #f4f4f4;
+        padding: 20px;
+      }
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+      .box {
+        width: 200px;
+        height: 150px;
+        background-color: #3498db;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        border-radius: 8px;
+        font-weight: bold;
+        cursor: pointer;
+        padding: 10px;
+      }
+
+      /* --- FILTERS (Static/Hover) --- */
+      .filter-blur:hover {
+        filter: blur(5px);
+      }
+      .filter-glow:hover {
+        filter: drop-shadow(0 0 10px gold);
+      } /* Simulates Glow */
+      .filter-shadow:hover {
+        filter: drop-shadow(10px 10px 5px rgba(0, 0, 0, 0.5));
+      }
+      .filter-alpha:hover {
+        filter: opacity(0.3);
+      }
+      .filter-invert:hover {
+        filter: invert(100%);
+      }
+      .filter-gray:hover {
+        filter: grayscale(100%);
+      }
+
+      /* --- TRANSITIONS --- */
+      /* Fade */
+      .trans-fade {
+        transition: opacity 1s ease;
+      }
+      .trans-fade:hover {
+        opacity: 0;
+      }
+
+      /* Wipe (Simulated by width change) */
+      .trans-wipe {
+        transition: width 1s ease;
+        overflow: hidden;
+        white-space: nowrap;
+        width: 200px;
+        background-color: purple;
+      }
+      .trans-wipe:hover {
+        width: 0px;
+      }
+
+      /* Dissolve (Fade + Color change) */
+      .trans-dissolve {
+        transition:
+          background-color 1s ease,
+          opacity 1s ease;
+        background-color: orange;
+      }
+      .trans-dissolve:hover {
+        background-color: red;
+        opacity: 0.1;
+      }
+
+      /* Slide */
+      .trans-slide {
+        transition: transform 1s ease;
+        background-color: green;
+        position: relative;
+      }
+      .trans-slide:hover {
+        transform: translateX(100px);
+      }
+
+      h2 {
+        border-bottom: 2px solid #333;
+        padding-bottom: 10px;
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>DHTML Visual Effects Demo</h1>
+    <p>Hover over the boxes to see the effects in action!</p>
+
+    <h2>1. Filters (Visual Styles)</h2>
+    <div class="container">
+      <div class="box filter-blur">Blur Effect</div>
+      <div class="box filter-glow">Glow Effect</div>
+      <div class="box filter-shadow">DropShadow</div>
+      <div class="box filter-alpha">Alpha (Opacity)</div>
+      <div class="box filter-invert">Invert Colors</div>
+      <div class="box filter-gray">Grayscale</div>
+    </div>
+
+    <h2>2. Transitions (Time-Varying Effects)</h2>
+    <div class="container">
+      <div class="box trans-fade">Fade Out</div>
+      <div class="box trans-wipe">Wipe (Closing)</div>
+      <div class="box trans-dissolve">Dissolve</div>
+      <div class="box trans-slide">Slide Right</div>
+    </div>
+
+    <script>
+      // You can also trigger these via JavaScript as mentioned in your notes
+      const slideBox = document.querySelector(".trans-slide");
+      slideBox.onclick = function () {
+        alert(
+          "This element uses a CSS Transition triggered by hover, but could also be moved by JavaScript!",
+        );
+      };
+    </script>
+  </body>
+</html>

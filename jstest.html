@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function Click() {
+        alert("Button Clicked");
+        document.getElementById("bt1").style.backgroundColor = "green";
+      }
+    </script>
+    <style>
+    
+        #box {
+          width: 200px;
+          height: 200px;
+          background-color: rgb(100, 100, 247);
+          background-size: cover;
+          filter: grayscale(100%) brightness(0.8)
+            drop-shadow(10px 10px 5px gray);
+        }
+      
+      #box:hover {
+        transition:   fadeIn 2s ease-in-out;
+        filter: blur(4px) grayscale(10%) brightness(1);
+        cursor: pointer;
+        animation: moveAndColor 3s infinite alternate;
+        
+      }
+
+      @keyframes moveAndColor {
+        from {
+          opacity: 1;
+        }
+        to {
+          opacity: 0.5;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <button
+      id="bt1"
+      style="
+        background-color: rgb(255, 0, 0);
+        border: none;
+        justify-content: center;
+        align-content: center;
+      "
+      onclick="Click()"
+    >
+      Click Me
+    </button>
+    <div id="box">This is a box.</div>
+    <br>
+    <br>
+    <input type="tel" name="" id="">
+    <select >
+      <option value="" >1</option>
+       <option value="" selected>2</option>
+        <option value="">more</option>
+    </select>
+    <br>
+    <table border="1" style="border-collapse: collapse;">
+        <tr>
+          <th>Name</th>
+          <th>Address</th>
+          <th colspan="2">Phone number</th>
+        </tr>
+        <tr>
+          <td>Bas</td>
+          <td>Mojo</td>
+          <td>+251940506590</td>
+          <td>12345678565</td>
+        </tr>
+    </table>
+    <ol type="1" start="4">
+      <li>sg</li>
+      <li>fsd</li>
+      <li>dfg</li>
+    </ol>
+    <ul style="list-style-type: square;"> <h3>My favourite foods</h3>
+      <li>Pizza</li>
+      <li>Burger</li>
+      <li>Injera</li>
+      <li>Sambusa</li>
+
+    </ul>
+  </body>
+</html>

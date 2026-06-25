@@ -1,0 +1,50 @@
+# Banking & Tax Web Application
+
+## 📌 Overview
+This project is a **web-based financial toolkit** built with **HTML, CSS, and JavaScript**.  
+It provides interactive calculators, visualizations, and a chatbot to assist users with **banking operations** and **tax computations** based on Ethiopian financial regulations.
+
+---
+
+## 💰 Banking Features
+The Banking module includes calculators and graphs for:
+- **Simple Interest**  
+- **Compound Interest**  
+- **Fixed Deposit**  
+- **Recurring Deposit**  
+
+Each calculator dynamically generates results and displays them with **interactive charts** for better visualization.
+
+---
+
+## 🏛️ Tax Features
+The Tax module covers:
+- **Personal Income Tax**  
+- **Value Added Tax (VAT)**  
+- **Excise Tax**  
+
+
+## Investment Feature 
+- **Investment Equity Prediction**  
+
+These tools help users estimate liabilities and forecast investment outcomes.
+
+---
+
+## 🤖 Chatbot
+- Integrated **chatbot** trained on Ethiopian tax and financial regulations.  
+- Provides guidance, clarifications, and quick answers to common financial queries.  
+- Built using **Chatbase integration** for conversational AI.
+
+---
+
+## 🛠️ Technology Stack
+- **Frontend:** HTML, CSS, JavaScript  
+- **Charts:** Chart.js for interactive graphs  
+- **Chatbot:** Chatbase (custom-trained on Ethiopian regulations)  
+- **Responsive Design:** Mobile-friendly layout with modern CSS practices  
+
+---
+
+..
+ Section 2, School of Information Science 

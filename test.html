@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Array Methods Demo</title>
+<script>
+function testArrayMethods() {
+  let arr = ["red", "blue", "green"];
+  document.write("<h3>Original array: " + arr + "</h3>");
+
+  // push - add to end
+  arr.push("yellow");
+  document.write("After push: " + arr + "<br>");
+
+  // pop - remove from end
+  let popped = arr.pop();
+  document.write("After pop (removed " + popped + "): " + arr + "<br>");
+
+  // unshift - add to front
+  arr.unshift("pink");
+  document.write("After unshift: " + arr + "<br>");
+
+  // shift - remove from front
+  let shifted = arr.shift();
+  document.write("After shift (removed " + shifted + "): " + arr + "<br>");
+
+  // concat - merge arrays
+  let arr2 = ["black", "white"];
+  let merged = arr.concat(arr2);
+  document.write("After concat: " + merged + "<br>");
+
+  // join - array to string
+  document.write("Join with hyphen: " + arr.join("- ") + "<br>");
+
+  // slice - extract portion
+  let sliced = arr.slice(0,2);
+  document.write("Slice (0,2): " + sliced + "<br>");
+
+  // splice - remove/insert
+  arr.splice(1,1,"purple"); // remove 1 at index 1, insert "purple"
+  document.write("After splice: " + arr + "<br>");
+
+  // sort - alphabetical
+  let sorted = arr.sort();
+  document.write("Sorted: " + sorted + "<br>");
+
+  // reverse - reverse order
+  let reversed = arr.reverse();
+  document.write("Reversed: " + reversed + "<br>");
+}
+</script>
+</head>
+<body onload="testArrayMethods()">
+</body>
+</html>
